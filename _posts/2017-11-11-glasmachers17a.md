@@ -25,6 +25,7 @@ lastpage: 32
 page: 17-32
 order: 17
 cycles: false
+bibtex_author: Glasmachers, Tobias
 author:
 - given: Tobias
   family: Glasmachers
