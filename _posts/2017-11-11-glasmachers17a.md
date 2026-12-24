@@ -7,7 +7,7 @@ abstract: "End-to-end learning refers to training a possibly complex learning sy
   learning and memory formation are covered by a holistic learning process. The power
   of end-to-end learning has been demonstrated on many tasks, like playing a whole
   array of Atari video games with a single architecture. While pushing for solutions
-  to more challenging tasks, network architectures keep growing more and more complex.\r
+  to more challenging tasks, network architectures keep growing more and more complex.
   In this paper we ask the question whether and to what extent end-to-end learning
   is a future-proof technique in the sense of \\emphscaling to complex and diverse
   data processing architectures. We point out potential inefficiencies, and we argue
