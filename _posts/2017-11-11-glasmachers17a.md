@@ -1,6 +1,6 @@
 ---
 title: Limits of End-to-End Learning
-abstract: "End-to-end learning refers to training a possibly complex learning system
+abstract: End-to-end learning refers to training a possibly complex learning system
   by applying gradient-based learning to the system as a whole. End-to-end learning
   systems are specifically designed so that all modules are differentiable. In effect,
   not only a central learning machine, but also all “peripheral” modules like representation
@@ -9,11 +9,11 @@ abstract: "End-to-end learning refers to training a possibly complex learning sy
   array of Atari video games with a single architecture. While pushing for solutions
   to more challenging tasks, network architectures keep growing more and more complex.
   In this paper we ask the question whether and to what extent end-to-end learning
-  is a future-proof technique in the sense of \\emphscaling to complex and diverse
+  is a future-proof technique in the sense of <em>scaling</em> to complex and diverse
   data processing architectures. We point out potential inefficiencies, and we argue
   in particular that end-to-end learning does not make optimal use of the modular
   design of present neural networks. Our surprisingly simple experiments demonstrate
-  these inefficiencies, up to the complete breakdown of learning."
+  these inefficiencies, up to the complete breakdown of learning.
 section: Accepted Papers
 layout: inproceedings
 series: Proceedings of Machine Learning Research
